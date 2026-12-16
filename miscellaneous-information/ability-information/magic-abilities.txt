@@ -5,7 +5,7 @@
 Some general notes:
 ⬥ The game runs on an internal tick system: **1t (tick) = 0.6s (seconds)**.
 ⬥ The minimum time between abilities is called the global cooldown: **1 gcd = 3t = 1.8s**.
-⬥ Debuff spells like Vuln <:Vuln:537349530551582720> or Enfeeble <:Enfeeble:567727986409734145> or Smoke Cloud <:smokecloud:856635090641879050> do not give adrenaline.
+⬥ Debuff spells like Vuln <:Vuln:1582678294996717649> or Enfeeble <:enfeeble:1582674416746102975> or Smoke Cloud <:smokecloud:1582674557481783328> do not give adrenaline.
 ⬥ Some useful sheets and resources are given below.
 
 .
@@ -32,7 +32,7 @@ Some general notes:
 *Note: If you have any difficulties in using the tools or understanding what the information means, you can always ask in <#656898197561802760>*.
 
 .
-## __Magic <:Magic:689504724159823906>__
+## __Magic <:magic:1582674470064226406>__
 This section covers auto attacks and spells, basic abilities, enhanced abilities, ultimate abilities, utility abilities and special attacks for Magic.
 
 .
@@ -40,7 +40,7 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 .tag:MagicAutos
 {
   "embed": {
-    "title": "__Barrages__ <:bloodbarrage:537338981747261446>",
+    "title": "__Barrages__ <:bloodbarrage:1582674382273388685>",
     "description": "⬥ It is an AoE:\n\u00a0\u00a0\u00a0\u00a0• 3x3 AoE\n\u00a0\u00a0\u00a0\u00a0• Secondary targets take reduced damage (0.7x)\n⬥ Each element has different effects when cast:\n\u00a0\u00a0\u00a0\u00a0• Smoke: Enemy hit chance reduced by 5% for 16t (9.6s)\n\u00a0\u00a0\u00a0\u00a0• Shadow: Enemy damage reduced by 5% for 16t (9.6s)\n\u00a0\u00a0\u00a0\u00a0• Blood: Heals you for 5% of damage dealt\n\u00a0\u00a0\u00a0\u00a0• Ice: Enemy is bound for 16t (9.6s)",
     "color": 39423
   }
@@ -51,7 +51,7 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 .
 {
   "embed": {
-    "title": "__Blitzes__ <:bloodblitz:535616247807868938>",
+    "title": "__Blitzes__ <:bloodblitz:1582674386752639127>",
     "description": "⬥ Single target version of Barrages\n⬥ Effects last for 12t (7.2s)",
     "color": 39423
   }
@@ -62,7 +62,7 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 .
 {
   "embed": {
-    "title": "__Vulnerability__ <:Vuln:537349530551582720>",
+    "title": "__Vulnerability__ <:Vuln:1582678294996717649>",
     "description": "⬥ Increases damage dealt by 10%\n⬥ Lasts 60s",
     "color": 39423
   }
@@ -73,7 +73,7 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 .
 {
   "embed": {
-    "title": "__Incite Fear__ <:incitefear:856635090783567902>",
+    "title": "__Incite Fear__ <:incitefear:1582674466247544924>",
     "description": "⬥ Every ability cast applies a stack:\n\u00a0\u00a0\u00a0\u00a0• Caps at 5 stacks, and at max stacks uses no runes on ability casts\n\u00a0\u00a0\u00a0\u00a0• Stacks are lost after 20s, refreshed upon applying another stack\n\u00a0\u00a0\u00a0\u00a0• Each stack reduces Tsunami's <:tsunami:535533809995874304> cast cost by -12% adrenaline\n⬥ Frost Surge:\n\u00a0\u00a0\u00a0\u00a0• At 5 stacks, ability casts trigger Frost Surge; deals 10-50% ability damage\n\u00a0\u00a0\u00a0\u00a0• Triggering it costs runes even at max stacks\n\u00a0\u00a0\u00a0\u00a0• Frost Surge is a 5x5 AoE around your primary target which hits up to 8 extra targets in range for 10-50% ability damage each\n\u00a0\u00a0\u00a0\u00a0• Frost Surge has a 12s cooldown, after an ability cast can trigger it again",
     "color": 39423
   }
@@ -84,7 +84,7 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 .
 {
   "embed": {
-    "title": "__Exsanguinate__ <:exsanguinate:856635090745950258>",
+    "title": "__Exsanguinate__ <:exsanguinate:1582674426376486962>",
     "description": "⬥ Every ability cast applies a stack:\n\u00a0\u00a0\u00a0\u00a0• Caps at 12 stacks, and at max stacks uses no runes on ability casts\n\u00a0\u00a0\u00a0\u00a0• Stacks are lost after 20s, refreshed upon applying another stack\n\u00a0\u00a0\u00a0\u00a0• Each stack increases basic ability damage by +1%",
     "color": 39423
   }
@@ -95,7 +95,7 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 .
 {
   "embed": {
-    "title": "__Smoke Cloud__ <:smokecloud:856635090641879050>",
+    "title": "__Smoke Cloud__ <:smokecloud:1582674557481783328>",
     "description": "⬥ Increases damage dealt with critical hits by 15% for Magic, 6% otherwise\n⬥ Lasts 120s",
     "color": 39423
   }
@@ -106,8 +106,8 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 .
 {
   "embed": {
-    "title": "__Animate Dead__ <:animatedead:856635090453135382>",
-    "description": "⬥ Applies a flat damage reduction:\n\u00a0\u00a0\u00a0\u00a0• Reduction based on 10% of equipped magic tank gear's armour + 25% of your current Defence <:Defence:689509250979987525> level after any buffs or debuffs\n\u00a0\u00a0\u00a0\u00a0• Damage reduced cannot exceed 60% of the damage taken\n\u00a0\u00a0\u00a0\u00a0• 60% cap is based off the damage after all other damage reductions such as deflect prayers (<:DeflectMelee:544195488447201300> / <:DeflectRange:544195488317046812> / <:DeflectMage:544195487926845462>) on the hit\n⬥ Lasts 12 minutes\n⬥ Does not reduce <:res:535541258844635148> / <:divert:787904334377648130> HP / adrenaline gain\n⬥ A calculator can be found [here](https://runescape.wiki/w/Calculator:Combat/Animate_Dead)",
+    "title": "__Animate Dead__ <:animatedead:1582674379408539658>",
+    "description": "⬥ Applies a flat damage reduction:\n\u00a0\u00a0\u00a0\u00a0• Reduction based on 10% of equipped magic tank gear's armour + 25% of your current Defence <:defence:1582683800532553858> level after any buffs or debuffs\n\u00a0\u00a0\u00a0\u00a0• Damage reduced cannot exceed 60% of the damage taken\n\u00a0\u00a0\u00a0\u00a0• 60% cap is based off the damage after all other damage reductions such as deflect prayers (<:deflectmelee:1582679381166530710> / <:deflectrange:1582683755217162260> / <:deflectmage:1582679378209538140>) on the hit\n⬥ Lasts 12 minutes\n⬥ Does not reduce <:res:535541258844635148> / <:divert:1582674319702630562> HP / adrenaline gain\n⬥ A calculator can be found [here](https://runescape.wiki/w/Calculator:Combat/Animate_Dead)",
     "color": 39423
   }
 }
@@ -153,7 +153,7 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 {
   "embed": {
     "title": "__Dragon Breath__ <:dbreath:535533833391702017>",
-    "description": "⬥ Cooldown: 12t (7.2s)\n⬥ It is an AoE:\n\u00a0\u00a0\u00a0\u00a0• AoE is straight line to target + 3x3 around it\n\u00a0\u00a0\u00a0\u00a0• Hits 5 targets, inclusive of main\n⬥ It is affected by Kerapac's wrist wraps <:kerapacswristwraps:869286640722513940>:\n\u00a0\u00a0\u00a0\u00a0• Next <:combust:1478063107908702482> to hit within 10t of the <:dbreath:535533833391702017> cast will have remaining hits instantly hit at 25% more damage\n\u00a0\u00a0\u00a0\u00a0• Within 10t means: if <:dbreath:535533833391702017> is cast t0, <:combust:1478063107908702482> has to hit within t0-9\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0⬩ Latest you can cast <:combust:1478063107908702482> is t7\n⬥ It is affected by the Dragonrider Amulet <:drider:656785090994503700>\n\u00a0\u00a0\u00a0\u00a0• Boosts damage by 10%\n\u00a0\u00a0\u00a0\u00a0• Has a 10% chance of applying a 3-hit DoT, each for 10% of <:dbreath:535533833391702017> max hit, rounded down (excludes boosts that do not normally boost bleeds)",
+    "description": "⬥ Cooldown: 12t (7.2s)\n⬥ It is an AoE:\n\u00a0\u00a0\u00a0\u00a0• AoE is straight line to target + 3x3 around it\n\u00a0\u00a0\u00a0\u00a0• Hits 5 targets, inclusive of main\n⬥ It is affected by Kerapac's wrist wraps <:kerapacswristwraps:869286640722513940>:\n\u00a0\u00a0\u00a0\u00a0• Next <:combust:1478063107908702482> to hit within 10t of the <:dbreath:535533833391702017> cast will have remaining hits instantly hit at 25% more damage\n\u00a0\u00a0\u00a0\u00a0• Within 10t means: if <:dbreath:535533833391702017> is cast t0, <:combust:1478063107908702482> has to hit within t0-9\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0⬩ Latest you can cast <:combust:1478063107908702482> is t7\n⬥ It is affected by the Dragonrider Amulet <:drider:1582678651005309009>\n\u00a0\u00a0\u00a0\u00a0• Boosts damage by 10%\n\u00a0\u00a0\u00a0\u00a0• Has a 10% chance of applying a 3-hit DoT, each for 10% of <:dbreath:535533833391702017> max hit, rounded down (excludes boosts that do not normally boost bleeds)",
     "color": 39423
   }
 }
@@ -164,7 +164,7 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 {
   "embed": {
     "title": "__Impact__ <:impact:535533809655873556>",
-    "description": "⬥ Cooldown: 25t (15s)\n\u00a0\u00a0\u00a0\u00a0• Charges: 2\n⬥ Stuns and binds for 3t (1.8s)\n⬥ It is affected by <:flankicon:841419289755385866>:\n\u00a0\u00a0\u00a0\u00a0• Increases Max by 40% per <:flankicon:841419289755385866> rank\n\u00a0\u00a0\u00a0\u00a0• Increases Minimum by 8% per <:flankicon:841419289755385866> Rank\n\u00a0\u00a0\u00a0\u00a0• No longer stuns or binds",
+    "description": "⬥ Cooldown: 25t (15s)\n\u00a0\u00a0\u00a0\u00a0• Charges: 2\n⬥ Stuns and binds for 3t (1.8s)\n⬥ It is affected by <:flankicon:1582685310171488348>:\n\u00a0\u00a0\u00a0\u00a0• Increases Max by 40% per <:flankicon:1582685310171488348> rank\n\u00a0\u00a0\u00a0\u00a0• Increases Minimum by 8% per <:flankicon:1582685310171488348> Rank\n\u00a0\u00a0\u00a0\u00a0• No longer stuns or binds",
     "color": 39423
   }
 }
@@ -175,7 +175,7 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 {
   "embed": {
     "title": "__Combust__ <:combust:1478063107908702482>",
-    "description": "⬥ Cooldown: 30t (18s)\n⬥ It is a Burn:\n\u00a0\u00a0\u00a0\u00a0• Not affected by <:precise:1005204971886743572>\n\u00a0\u00a0\u00a0\u00a0• Hits every 3t (1.8s), for a total of 10 times\n⬥ Affected by <:lunging:1009423860875153559>:\n\u00a0\u00a0\u00a0\u00a0• Increases damage by 10% + 3% per <:lunging:1009423860875153559> rank\n⬥ Affected by <:dbreath:535533833391702017> modified by Kerapac's wrist wraps <:kerapacswristwraps:869286640722513940>\n\u00a0\u00a0\u00a0\u00a0• Next <:combust:1478063107908702482> to hit within 10t of the <:dbreath:535533833391702017> cast will have remaining hits instantly hit at 25% more damage\n\u00a0\u00a0\u00a0\u00a0• Within 10t means: if <:dbreath:535533833391702017> is cast t0, <:combust:1478063107908702482> has to hit within t0-9\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0⬩ Latest you can cast <:combust:1478063107908702482> is t7\n⬥ Deals 40% increased damage if used within 15 seconds of <:roarofawakening:1266417538045317121> <:spec:537340400273195028>",
+    "description": "⬥ Cooldown: 30t (18s)\n⬥ It is a Burn:\n\u00a0\u00a0\u00a0\u00a0• Not affected by <:precise:1582685346380906598>\n\u00a0\u00a0\u00a0\u00a0• Hits every 3t (1.8s), for a total of 10 times\n⬥ Affected by <:lunging:1582685333646999622>:\n\u00a0\u00a0\u00a0\u00a0• Increases damage by 10% + 3% per <:lunging:1582685333646999622> rank\n⬥ Affected by <:dbreath:535533833391702017> modified by Kerapac's wrist wraps <:kerapacswristwraps:869286640722513940>\n\u00a0\u00a0\u00a0\u00a0• Next <:combust:1478063107908702482> to hit within 10t of the <:dbreath:535533833391702017> cast will have remaining hits instantly hit at 25% more damage\n\u00a0\u00a0\u00a0\u00a0• Within 10t means: if <:dbreath:535533833391702017> is cast t0, <:combust:1478063107908702482> has to hit within t0-9\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0⬩ Latest you can cast <:combust:1478063107908702482> is t7\n⬥ Deals 40% increased damage if used within 15 seconds of <:roarofawakening:1582685162775257169> <:spec:537340400273195028>",
     "color": 39423
   }
 }
@@ -186,7 +186,7 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 {
   "embed": {
     "title": "__Chain__ <:chain:1478063105182269460>",
-    "description": "⬥ Cooldown: 17t (10.2s)\n⬥ It is an AoE:\n\u00a0\u00a0\u00a0\u00a0• Hits within a 5 square radius from SW tile of initial target\n\u00a0\u00a0\u00a0\u00a0• Hits 3 targets, inclusive of main\n\u00a0\u00a0\u00a0\u00a0• Does not hit things on initial target's SW tile\n⬥ Secondary targets hit by <:chain:1478063105182269460> take the next ability cast on your main target within 6s at 30% \n⬥ Affected by Caroming <:caroming4:791281588792590336>\n\u00a0\u00a0\u00a0\u00a0• <:chain:1478063105182269460> secondary target damage increased by 5% + 5% per Caroming rank",
+    "description": "⬥ Cooldown: 17t (10.2s)\n⬥ It is an AoE:\n\u00a0\u00a0\u00a0\u00a0• Hits within a 5 square radius from SW tile of initial target\n\u00a0\u00a0\u00a0\u00a0• Hits 3 targets, inclusive of main\n\u00a0\u00a0\u00a0\u00a0• Does not hit things on initial target's SW tile\n⬥ Secondary targets hit by <:chain:1478063105182269460> take the next ability cast on your main target within 6s at 30% \n⬥ Affected by Caroming <:caroming4:1582679122906452088>\n\u00a0\u00a0\u00a0\u00a0• <:chain:1478063105182269460> secondary target damage increased by 5% + 5% per Caroming rank",
     "color": 39423
   }
 }
@@ -197,7 +197,7 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 {
   "embed": {
     "title": "__Greater Chain__ <:gchain:1478063106914779166>",
-    "description": "⬥ Cooldown: 17t (10.2s)\n⬥ It is an AoE:\n\u00a0\u00a0\u00a0\u00a0• Hits within a 5 square radius from SW tile of initial target\n\u00a0\u00a0\u00a0\u00a0• Hits 7 targets, inclusive of main\n\u00a0\u00a0\u00a0\u00a0• Does not hit things on initial target's SW tile\n⬥ Secondary targets hit by <:gchain:1478063106914779166> take the next ability cast on your main target within 6s at 50% \n⬥ Affected by Caroming <:caroming4:791281588792590336>\n\u00a0\u00a0\u00a0\u00a0• <:gchain:1478063106914779166> secondary target damage increased by 5% + 5% per Caroming rank",
+    "description": "⬥ Cooldown: 17t (10.2s)\n⬥ It is an AoE:\n\u00a0\u00a0\u00a0\u00a0• Hits within a 5 square radius from SW tile of initial target\n\u00a0\u00a0\u00a0\u00a0• Hits 7 targets, inclusive of main\n\u00a0\u00a0\u00a0\u00a0• Does not hit things on initial target's SW tile\n⬥ Secondary targets hit by <:gchain:1478063106914779166> take the next ability cast on your main target within 6s at 50% \n⬥ Affected by Caroming <:caroming4:1582679122906452088>\n\u00a0\u00a0\u00a0\u00a0• <:gchain:1478063106914779166> secondary target damage increased by 5% + 5% per Caroming rank",
     "color": 39423
   }
 }
@@ -253,7 +253,7 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 .
 {
   "embed": {
-    "title": "__Smoke Tendrils__ <:Smoke_Tendrils:536257336130404372>",
+    "title": "__Smoke Tendrils__ <:smoketendrils:1582674563710451843>",
     "description": "⬥ Cooldown: 75t (45s)\n⬥ Adrenaline Cost: 0%\n⬥ Channelled ability, 4 hits at full channel duration (7t, 4.2s)\n⬥ Inflicts self-damage each hit\n⬥ Each hit is a guaranteed critical hit",
     "color": 39423
   }
@@ -264,7 +264,7 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 .
 {
   "embed": {
-    "title": "__Magma Tempest__ <:magmatempest:902209626509025290> / <:magmatempesttarget:924741973858996284>",
+    "title": "__Magma Tempest__ <:magmatemptest:1478063454173532242> / <:magmatempesttarget:1478063118302052352>",
     "description": "⬥ Cooldown: 35t (21s)\n⬥ Adrenaline Cost: 20%\n⬥ Is a 5x5 area-of-effect\n⬥ Hits every 1.2s (2t) over 9.6s for a total of 8 hits\n⬥ Cannot critical hit\n⬥ Has two variants, see differences using `!magma`",
     "color": 39423
   }
@@ -276,7 +276,7 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 {
   "embed": {
     "title": "__Corruption Blast__ <:corruption_blast:1478063113659093075>",
-    "description": "⬥ Cooldown: 25t (15s)\n⬥ Adrenaline Cost: 20%\n⬥ It is a DoT:\n\u00a0\u00a0\u00a0\u00a0• Not affected by <:precise:1005204971886743572>\n\u00a0\u00a0\u00a0\u00a0• Hits every 2t (1.2s), for a total of 5 times\n⬥ It is an AoE:\n\u00a0\u00a0\u00a0\u00a0• Spreads to targets within 2 tiles each hit",
+    "description": "⬥ Cooldown: 25t (15s)\n⬥ Adrenaline Cost: 20%\n⬥ It is a DoT:\n\u00a0\u00a0\u00a0\u00a0• Not affected by <:precise:1582685346380906598>\n\u00a0\u00a0\u00a0\u00a0• Hits every 2t (1.2s), for a total of 5 times\n⬥ It is an AoE:\n\u00a0\u00a0\u00a0\u00a0• Spreads to targets within 2 tiles each hit",
     "color": 39423
   }
 }
@@ -288,8 +288,8 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 .tag:mageSpecial
 {
   "embed": {
-    "title": "__Guthix Staff__ <:gstaff:513203008608141314>",
-    "description": "⬥ Adrenaline Cost: 25% (22.5% with <:rov:513201065877831680>)\n⬥ Applies an affinity and defence reduction:\n\u00a0\u00a0\u00a0\u00a0• +2 affinity\n\u00a0\u00a0\u00a0\u00a0• Reduces <:Defence:689509250979987525> level by 5% of base",
+    "title": "__Guthix Staff__ <:gstaff:1582681382285611119>",
+    "description": "⬥ Adrenaline Cost: 25% (22.5% with <:rov:1582686182515409056>)\n⬥ Applies an affinity and defence reduction:\n\u00a0\u00a0\u00a0\u00a0• +2 affinity\n\u00a0\u00a0\u00a0\u00a0• Reduces <:defence:1582683800532553858> level by 5% of base",
     "color": 39423
   }
 }
@@ -300,7 +300,7 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 {
   "embed": {
     "title": "__Armadyl Battlestaff__ <:armadylbattlestaff:881962727705280512>",
-    "description": "⬥ Adrenaline Cost: 50% (45% with <:rov:513201065877831680>)\n⬥ Channelled ability, 5 hits at full channel duration (5t, 3s)\n⬥ Subsequent hits deal increasing damage",
+    "description": "⬥ Adrenaline Cost: 50% (45% with <:rov:1582686182515409056>)\n⬥ Channelled ability, 5 hits at full channel duration (5t, 3s)\n⬥ Subsequent hits deal increasing damage",
     "color": 39423
   }
 }
@@ -310,8 +310,8 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 .
 {
   "embed": {
-    "title": "__Iban's Staff__ <:ibansstaff:1215929543068618752>",
-    "description": "⬥ Adrenaline Cost: 50% (45% with <:rov:513201065877831680>)",
+    "title": "__Iban's Staff__ <:ibansstaff:1582681394587373578>",
+    "description": "⬥ Adrenaline Cost: 50% (45% with <:rov:1582686182515409056>)",
     "color": 39423
   }
 }
@@ -320,8 +320,8 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 .
 {
   "embed": {
-    "title": "__Legatus's Emberstaff__ <:legatusemberstaff:1451134746280329357>",
-    "description": "⬥ Adrenaline Cost: 35% (31.5% with <:rov:513201065877831680>)\n⬥  Deals 1% increased damage for each 1% life points the target is missing\n\u00a0\u00a0\u00a0\u00a0• Up to a maximum of 75%",
+    "title": "__Legatus's Emberstaff__ <:legatusemberstaff:1582681410374737961>",
+    "description": "⬥ Adrenaline Cost: 35% (31.5% with <:rov:1582686182515409056>)\n⬥  Deals 1% increased damage for each 1% life points the target is missing\n\u00a0\u00a0\u00a0\u00a0• Up to a maximum of 75%",
     "color": 39423
   }
 }
@@ -330,8 +330,8 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 .
 {
   "embed": {
-    "title": "__Roar of Awakening__ <:roarofawakening:1266417538045317121>",
-    "description": "⬥ Special Attack: Soulfire\n⬥ Cooldown: 75t (45s)\n⬥ Adrenaline Cost: 35% (31.5% with <:rov:513201065877831680>)\n⬥ Hits every 1.8s (3t) over 12.6s for a total of 7 hits.\n ⬥ Gain Conflagrate buff for 15s (25t).\n \u00a0\u00a0\u00a0\u00a0• Next <:combust:1478063107908702482> deals 40% increased damage.\n⬥ Can get reset while having at least 1 <:essencecorruption:1266418936820404295>\n\u00a0\u00a0\u00a0\u00a0• For more information on <:essencecorruption:1266418936820404295>, use `!essencecorruption` in <#534563158304620564>",
+    "title": "__Roar of Awakening__ <:roarofawakening:1582685162775257169>",
+    "description": "⬥ Special Attack: Soulfire\n⬥ Cooldown: 75t (45s)\n⬥ Adrenaline Cost: 35% (31.5% with <:rov:1582686182515409056>)\n⬥ Hits every 1.8s (3t) over 12.6s for a total of 7 hits.\n ⬥ Gain Conflagrate buff for 15s (25t).\n \u00a0\u00a0\u00a0\u00a0• Next <:combust:1478063107908702482> deals 40% increased damage.\n⬥ Can get reset while having at least 1 <:essencecorruption:1582683806471688264>\n\u00a0\u00a0\u00a0\u00a0• For more information on <:essencecorruption:1582683806471688264>, use `!essencecorruption` in <#534563158304620564>",
     "color": 39423
   }
 }
@@ -341,8 +341,8 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 .
 {
   "embed": {
-    "title": "__Fractured Staff of Armadyl__ <:soa:869284271595069451>",
-    "description": "⬥ Special Attack: Instability\n⬥ Cooldown: 100t (60s)\n⬥ Adrenaline Cost: 50% (45% with <:rov:513201065877831680>)\n⬥ Lasts 50t (30s)\n⬥ Whenever a magic critical hit is inflicted on primary target, an additional *Time Strike* will be fired\n\u00a0\u00a0\u00a0\u00a0• *Time Strike* deals 90%-110% damage to your current target\n⬥ For more information on how to use the special attack, use `!fsoa` in <#534563158304620564>",
+    "title": "__Fractured Staff of Armadyl__ <:fsoa:1582681363918622770>",
+    "description": "⬥ Special Attack: Instability\n⬥ Cooldown: 100t (60s)\n⬥ Adrenaline Cost: 50% (45% with <:rov:1582686182515409056>)\n⬥ Lasts 50t (30s)\n⬥ Whenever a magic critical hit is inflicted on primary target, an additional *Time Strike* will be fired\n\u00a0\u00a0\u00a0\u00a0• *Time Strike* deals 90%-110% damage to your current target\n⬥ For more information on how to use the special attack, use `!fsoa` in <#534563158304620564>",
     "color": 39423
   }
 }
@@ -355,7 +355,7 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 {
   "embed": {
     "title": "__Omnipower__ <:omni:535533809664262179>",
-    "description": "⬥ Cooldown: 50t (30s)\n⬥ Adrenaline Cost: 60%\n⬥ Affected by the Igneous Kal-Mej <:igneouskalmej:1153772938252787793> and Igneous Kal-Zuk <:igneouskalzuk:902209626479685734>\n\u00a0\u00a0\u00a0\u00a0• Fires 4 hits\n\u00a0\u00a0\u00a0\u00a0• Increases average ability damage from 460% to 540%",
+    "description": "⬥ Cooldown: 50t (30s)\n⬥ Adrenaline Cost: 60%\n⬥ Affected by the Igneous Kal-Mej <:igneouskalmej:1153772938252787793> and Igneous Kal-Zuk <:igneouskalzuk:1582678640733192202>\n\u00a0\u00a0\u00a0\u00a0• Fires 4 hits\n\u00a0\u00a0\u00a0\u00a0• Increases average ability damage from 460% to 540%",
     "color": 39423
   }
 }
@@ -365,7 +365,7 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 .
 {
   "embed": {
-    "title": "__Sunshine__ <:sunshine:994921119381463070>",
+    "title": "__Sunshine__ <:sunshine:1478063258555650159>",
     "description": "⬥ Cooldown: 100t (60s)\n⬥ Adrenaline Cost: 100%\n⬥ It is an on cast buff\n⬥ Increases damage by 50% from t0→t51 (52t/31.2s duration); buff starts t1\n⬥ 7x7 buff radius\n⬥ Does not incur the auto cooldown\n⬥ Planted Feet <:pf:689501925770919981> increases duration to t0→t64 (65t/39s)); buff starts t1",
     "color": 39423
   }
@@ -376,8 +376,8 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 .
 {
   "embed": {
-    "title": "__Greater Sunshine__ <:gsunshine:994644352871714836>",
-    "description": "⬥ Cooldown: 100t (60s)\n⬥ Adrenaline Cost: 100%\n⬥ Duration becomes t0→t64 (65t/39s duration); buff starts t1\n\u00a0\u00a0\u00a0\u00a0• Using <:pf:689501925770919981> does not extend this further\n⬥ <:gsunshine:994644352871714836> retains the DoT effect of <:sunshine:994921119381463070>\n\u00a0\u00a0\u00a0\u00a0• Using <:pf:689501925770919981> will cancel this",
+    "title": "__Greater Sunshine__ <:gsunshine:1582674432634134680>",
+    "description": "⬥ Cooldown: 100t (60s)\n⬥ Adrenaline Cost: 100%\n⬥ Duration becomes t0→t64 (65t/39s duration); buff starts t1\n\u00a0\u00a0\u00a0\u00a0• Using <:pf:689501925770919981> does not extend this further\n⬥ <:gsunshine:1582674432634134680> retains the DoT effect of <:sunshine:1478063258555650159>\n\u00a0\u00a0\u00a0\u00a0• Using <:pf:689501925770919981> will cancel this",
     "color": 39423
   }
 }
@@ -388,7 +388,7 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 {
   "embed": {
     "title": "__Tsunami__ <:tsunami:535533809995874304>",
-    "description": "⬥ Cooldown: 100t (60s)\n⬥ Adrenaline Cost: 100%\n⬥ It is an AoE\n⬥ Provides a Critical Adrenaline buff:\n\u00a0\u00a0\u00a0\u00a0• For the next 30s, <:magic:689504724159823906> critical hits give 8% adrenaline\n\u00a0\u00a0\u00a0\u00a0• This buff is applied on release of the ability\n⬥ Adrenaline cost can be reduced through auto-casting Incite Fear <:incitefear:856635090783567902>\n\u00a0\u00a0\u00a0\u00a0• Each stack reduces <:tsunami:535533809995874304> adrenaline cost by 12, down to 40% at 5 stacks",
+    "description": "⬥ Cooldown: 100t (60s)\n⬥ Adrenaline Cost: 100%\n⬥ It is an AoE\n⬥ Provides a Critical Adrenaline buff:\n\u00a0\u00a0\u00a0\u00a0• For the next 30s, <:magic:1582674470064226406> critical hits give 8% adrenaline\n\u00a0\u00a0\u00a0\u00a0• This buff is applied on release of the ability\n⬥ Adrenaline cost can be reduced through auto-casting Incite Fear <:incitefear:1582674466247544924>\n\u00a0\u00a0\u00a0\u00a0• Each stack reduces <:tsunami:535533809995874304> adrenaline cost by 12, down to 40% at 5 stacks",
     "color": 39423
   }
 }
@@ -401,7 +401,7 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 {
   "embed": {
     "title": "__Surge__ <:surge:535533810004262912>",
-    "description": "⬥ Cooldown: 34t (20.4s)\n⬥ It is a Mobility ability:\n\u00a0\u00a0\u00a0\u00a0• Moves you forward 10 tiles\n⬥ Affected by Mobile <:mob:689501908628799488>\n\u00a0\u00a0\u00a0\u00a0• Reduces cooldown to 17t (10.2s)\n⬥ Can be upgraded with a Double Surge codex: <:surgecodex:602561894414417944>\n\u00a0\u00a0\u00a0\u00a0• Gives you a second <:surge:535533810004262912> on its own 34t (17t <:mob:689501908628799488>) internal cooldown that is used after the first",
+    "description": "⬥ Cooldown: 34t (20.4s)\n⬥ It is a Mobility ability:\n\u00a0\u00a0\u00a0\u00a0• Moves you forward 10 tiles\n⬥ Affected by Mobile <:mob:689501908628799488>\n\u00a0\u00a0\u00a0\u00a0• Reduces cooldown to 17t (10.2s)\n⬥ Can be upgraded with a Double Surge codex: <:surgecodex:1582686894972739634>\n\u00a0\u00a0\u00a0\u00a0• Gives you a second <:surge:535533810004262912> on its own 34t (17t <:mob:689501908628799488>) internal cooldown that is used after the first",
     "color": 39423
   }
 }
@@ -422,7 +422,7 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
 .
 {
   "embed": {
-    "title": "<:Magic:689504724159823906> __Magic Ability Index__ <:Magic:689504724159823906>",
+    "title": "<:magic:1582674470064226406> __Magic Ability Index__ <:magic:1582674470064226406>",
     "description": "⬥ Click the links to quickly navigate to that ability's information.\n⬥ General notes can be found in the introduction [here]($linkmsg_intro$).",
     "color": 39423,
     "fields": [
@@ -474,7 +474,7 @@ This section covers auto attacks and spells, basic abilities, enhanced abilities
     "color": 39423,
     "fields": [
       {
-      	"name": "__Magic Abilities__ <:Magic:689504724159823906>",
+      	"name": "__Magic Abilities__ <:magic:1582674470064226406>",
         "value": "⬥ [Spells & Auto Attacks]($linkmsg_MagicAutos$)\n⬥ [Basic Abilities]($linkmsg_magicBasics$)\n⬥ [Enhanced Abilities]($linkmsg_magicEnhanced$)\n⬥ [Special Attacks]($linkmsg_mageSpecial$)\n⬥ [Ultimate Abilities]($linkmsg_mageUltimates$)\n⬥ [Utility Abilities]($linkmsg_mageUtility$)",
         "inline": true
       }

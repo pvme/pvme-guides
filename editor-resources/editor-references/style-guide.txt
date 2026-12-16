@@ -34,8 +34,8 @@ Always end full sentences with a full stop / period
 ⬥ **Spacing**: Emojis require a space before **and** after:
 ```
 ❌ Detonate<:deto:123> is a spell.
-❌ Spellbook Swap <:SBS:543875425055670275>is a spell.
-✅ Spellbook Swap <:SBS:543875425055670275> is a spell.
+❌ Spellbook Swap <:sbs:1582674522186850374>is a spell.
+✅ Spellbook Swap <:sbs:1582674522186850374> is a spell.
 ```
 
 ⬥ There are a few **exceptions** where spaces are not needed:
@@ -190,7 +190,7 @@ This is the new section
 ⬥ Add a note on any gear where perks differ from standard ones listed in <#553632787639435284>
 
 ⬥ For AFK guides, notes may be added to the `Mandatory AFK Requirements` embed for:
-    • Required ability unlocks (including <:necromancy:1148995625896120460> Talent Tree)
+    • Required ability unlocks (including <:necromancy:1582685446180315216> Talent Tree)
     • Mandatory gear/items differing from those listed in <#1251377307315077151>
 
 .
@@ -199,9 +199,9 @@ This is the new section
 .
 ⬥ Use [full emoji codes](<https://raw.githubusercontent.com/pvme/pvme-settings/master/emojis/emojis.json>), e.g., `<:emoji:ID>`
 
-⬥ Use `+` to combine same-tick actions, e.g., <:vulnbomb:655341074235129858> + <:deathskulls:1159434663903899728>
+⬥ Use `+` to combine same-tick actions, e.g., <:vulnbomb:1582675560029749430> + <:deathskulls:1159434663903899728>
 
-⬥ Use `→` to separate ticks and GCDs, e.g., <:rapid:1580544820550836284> → <:snap:535534127131394088>
+⬥ Use `→` to separate ticks and GCDs, e.g., <:rapid:1580544820550836284> → <:snapshot:1478061855732666439>
 
 ⬥ Use `()` for:
     • Target cycle (tc)
@@ -209,25 +209,25 @@ This is the new section
     • Waiting (2t) - ticks are from previous action
     • Channel durations (3 hit)
     • Weapon types (DW) / (2H)
-    • Autocasting (<:exsanguinate:856635090745950258>)
+    • Autocasting (<:exsanguinate:1582674426376486962>)
 
-⬥ Include non-ability actions, e.g., <:vulnbomb:655341074235129858> <:adrenrenewal:736298121704767538> <:undeadslayer:641339922019516416> <:dragonslayer:641339921814126594> <:demonslayer:641339921675845633> <:nip:537336877900890135>
+⬥ Include non-ability actions, e.g., <:vulnbomb:1582675560029749430> <:adrenrenewal:1582674687715180626> <:undeadslayer:1582678279381590016> <:dragonslayer:1582674322445705298> <:demonslayer:1582674312710725785> <:nip:1582674737136541706>
 
 ⬥ Use `s` and `r` to represent stall & release, e.g.:
     • `s<ability> → r<ability> + <nextability>`
 
 .
-⬥ Use <:spec:537340400273195028> and <:eofspec:1257438999794946099> properly, e.g.:
+⬥ Use <:spec:537340400273195028> and <:eofspec:1582674329974476810> properly, e.g.:
     • Weapon specs: `<:sgb> <:spec>` <:sgb:626466665848242186> <:spec:537340400273195028>
-    • EOF specs: `<:sgb> <:eofspec>` <:sgb:626466665848242186> <:eofspec:1257438999794946099>
+    • EOF specs: `<:sgb> <:eofspec>` <:sgb:626466665848242186> <:eofspec:1582674329974476810>
 
 ⬥ Show ammo swaps before and after abilities, e.g.:
-    • Single ammo switch: <:gricocaroming:1580544996312879205> → <:fularrow:971025696958853180> <:sgb:626466665848242186> <:eofspec:1257438999794946099> → etc.
-        ⬩ Includes off-style abilities: <:hydrixbakri:550834403136503822> <:gricocaroming:1580544996312879205> → etc.
-    • Multiple ammo switch (like "wensporing"): <:gricocaroming:1580544996312879205> → <:wenarrow:971025697046925362> <:dbow:643848618553507843> <:eofspec:1257438999794946099> <:deathsporearrows:900758234527301642> → etc.
+    • Single ammo switch: <:gricocaroming:1580544996312879205> → <:fularrow:971025696958853180> <:sgb:626466665848242186> <:eofspec:1582674329974476810> → etc.
+        ⬩ Includes off-style abilities: <:hydrixbakri:1582678330652491777> <:gricocaroming:1580544996312879205> → etc.
+    • Multiple ammo switch (like "wensporing"): <:gricocaroming:1580544996312879205> → <:wenarrow:971025697046925362> <:dbow:1582683585155170424> <:eofspec:1582674329974476810> <:deathsporearrows:1582678320435167234> → etc.
 
 ⬥ 0-tick abilities should follow this pattern:
-    • <:roarofawakening:1266417538045317121> <:spec:537340400273195028> (0tick)
+    • <:roarofawakening:1582685162775257169> <:spec:537340400273195028> (0tick)
     • Add a note pointing to the `!0tick` command
 
 .

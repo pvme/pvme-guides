@@ -6,7 +6,7 @@ Some general notes:
 ⬥ The game runs on an internal tick system: **1t (tick) = 0.6s (seconds)**.
 ⬥ The minimum time between abilities is called the global cooldown: **1 gcd = 3t = 1.8s**.
 ⬥ Auto attacks will only give adrenaline if they hit (splash = no adrenaline gain).
-    • Debuff spells like Vuln <:Vuln:537349530551582720> or Enfeeble <:Enfeeble:567727986409734145> or Smoke Cloud <:smokecloud:856635090641879050> do not give adrenaline.
+    • Debuff spells like Vuln <:Vuln:1582678294996717649> or Enfeeble <:enfeeble:1582674416746102975> or Smoke Cloud <:smokecloud:1582674557481783328> do not give adrenaline.
 ⬥ Some useful sheets and resources are given below.
 
 .
@@ -33,7 +33,7 @@ Some general notes:
 *Note: If you have any difficulties in using the tools or understanding what the information means, you can always ask in <#656898197561802760>*.
 
 .
-## __Constitution <:constitution:689509250887712902>__
+## __Constitution <:constitution:1582679419976159282>__
 This section covers auto attacks, basics, thresholds, ultimate abilities and special attacks for Defence.
 
 .
@@ -41,7 +41,7 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 .tag:constitutionAutos
 {
   "embed": {
-    "title": "__Default Auto__ <:constitution:689509250887712902>",
+    "title": "__Default Auto__ <:constitution:1582679419976159282>",
     "description": "⬥ Cooldown: Based on Weapon Speed\n\u00a0\u00a0\u00a0\u00a0• Fastest: 4t (2.4s)\n\u00a0\u00a0\u00a0\u00a0• Fast: 5t (3.0s)\n\u00a0\u00a0\u00a0\u00a0• Average: 6t (3.6s)\n⬥ Takes on style of main hand weapon",
     "color": 12190465
   }
@@ -54,7 +54,7 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 .tag:constitutionBasics
 {
   "embed": {
-    "title": "__Siphon__ <:siphon:553050198012854275>",
+    "title": "__Siphon__ <:siphon:1582674368461410416>",
     "description": "⬥ Cooldown: 100t (60s)\n⬥ Only works on targets with more adrenaline than you",
     "color": 12190465
   }
@@ -65,7 +65,7 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 .
 {
   "embed": {
-    "title": "__Sacrifice__ <:sacrifice:513201065907322880>",
+    "title": "__Sacrifice__ <:sacrifice:1582674362602094614>",
     "description": "⬥ Cooldown: 50t (30s)\n⬥ Heal for 25% of your damage dealt\n\u00a0\u00a0\u00a0\u00a0• Increased to 100% if killing hit",
     "color": 12190465
   }
@@ -76,8 +76,8 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 .
 {
   "embed": {
-    "title": "__Storm Shards__ <:stormshards:536256663641128971>",
-    "description": "⬥ Cooldown: 50t (30s)\n⬥ Stacks delayed ability damage on target\n\u00a0\u00a0\u00a0\u00a0• Up to 10 stacks\n\u00a0\u00a0\u00a0\u00a0• Damage is triggered by using <:shatter:536256673904328704>\n⬥ Damage when triggered is dependant on weapon which applied the <:stormshards:536256663641128971>",
+    "title": "__Storm Shards__ <:stormshards:1582678273446510653>",
+    "description": "⬥ Cooldown: 50t (30s)\n⬥ Stacks delayed ability damage on target\n\u00a0\u00a0\u00a0\u00a0• Up to 10 stacks\n\u00a0\u00a0\u00a0\u00a0• Damage is triggered by using <:shatter:1582674365294579732>\n⬥ Damage when triggered is dependant on weapon which applied the <:stormshards:1582678273446510653>",
     "color": 12190465
   }
 }
@@ -98,7 +98,7 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 .
 {
   "embed": {
-    "title": "__Eat Food__ <:eatfood:1073883122069934182>",
+    "title": "__Eat Food__ <:eatfood:1582674325348155422>",
     "description": "⬥ Cooldown: 0t (0s)\n⬥ Eats food",
     "color": 12190465
   }
@@ -109,7 +109,7 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 .
 {
   "embed": {
-    "title": "__Tuska's Wrath__ <:tuskas:513201065513058306>",
+    "title": "__Tuska's Wrath__ <:tuskas:1582678276252635178>",
     "description": "⬥ Cooldown: 200t (120s)\n\u00a0\u00a0\u00a0\u00a0• 25t (15s) if used on non slayer target\n⬥ If enemy is your **active slayer target**, it will do `100*(Slayer level` damage)\n\u00a0\u00a0\u00a0\u00a0• All bosses except The Magister are immune to this effect",
     "color": 12190465
   }
@@ -122,8 +122,8 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 .tag:constitutionThresholds
 {
   "embed": {
-    "title": "__Reprisal__ <:reprisal:513190159462694912>",
-    "description": "⬥ Cooldown: 100t (60s)\n⬥ Duration: 10t (6s), or <:reprisal:513190159462694912> is cast again\n⬥ Stores incoming damage while active (up to 30,000)\n⬥ Stored damage dealt to target at end of duration",
+    "title": "__Reprisal__ <:reprisal:1582674359401717851>",
+    "description": "⬥ Cooldown: 100t (60s)\n⬥ Duration: 10t (6s), or <:reprisal:1582674359401717851> is cast again\n⬥ Stores incoming damage while active (up to 30,000)\n⬥ Stored damage dealt to target at end of duration",
     "color": 12190465
   }
 }
@@ -133,8 +133,8 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 .
 {
   "embed": {
-    "title": "__Shatter__ <:shatter:536256673904328704>",
-    "description": "⬥ Cooldown: 200t (120s)\n⬥ Unleashes all Storm Shards <:stormshards:536256663641128971> on target\n⬥ Maximum hit of 30,000\n⬥ Damage is based on weapon which applied <:stormshards:536256663641128971> , but effected by damage boosts when <:shatter:536256673904328704> is used",
+    "title": "__Shatter__ <:shatter:1582674365294579732>",
+    "description": "⬥ Cooldown: 200t (120s)\n⬥ Unleashes all Storm Shards <:stormshards:1582678273446510653> on target\n⬥ Maximum hit of 30,000\n⬥ Damage is based on weapon which applied <:stormshards:1582678273446510653> , but effected by damage boosts when <:shatter:1582674365294579732> is used",
     "color": 12190465
   }
 }
@@ -147,8 +147,8 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 .
 {
   "embed": {
-    "title": "__Essence of Finality__ <:eofspec:1257438999794946099>",
-    "description": "⬥ Cooldown: 0t (0s)\n⬥ Adrenaline cost: dependant on weapon stored in Essence of Finality <:eof:787526151978614824>\n⬥ main hand weapon must be of the same style as weapon stored",
+    "title": "__Essence of Finality__ <:eofspec:1582674329974476810>",
+    "description": "⬥ Cooldown: 0t (0s)\n⬥ Adrenaline cost: dependant on weapon stored in Essence of Finality <:eof:1582678660907802654>\n⬥ main hand weapon must be of the same style as weapon stored",
         "footer": {
       "text": "This ability requires an Essence of Finality with a stored weapon"
     },
@@ -174,8 +174,8 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 .tag:constitutionUltimates
 {
   "embed": {
-    "title": "__Guthix's Blessing__ <:guthixsblessing:553050196767145995>",
-    "description": "⬥ Cooldown: 500t (300s)\n⬥ Duration: 16t (9.6s)\n⬥ Every 4t (1.6s) heal for 8% of your max HP\n\u00a0\u00a0\u00a0\u00a0• Enemies may target the butterfly and end effects early\n⬥ Shares cooldown with <:excal:641337999170207763>",
+    "title": "__Guthix's Blessing__ <:guthixsblessing:1582674333120069645>",
+    "description": "⬥ Cooldown: 500t (300s)\n⬥ Duration: 16t (9.6s)\n⬥ Every 4t (1.6s) heal for 8% of your max HP\n\u00a0\u00a0\u00a0\u00a0• Enemies may target the butterfly and end effects early\n⬥ Shares cooldown with <:excal:1582681258146660462>",
     "color": 12190465
   }
 }
@@ -185,8 +185,8 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 .
 {
   "embed": {
-    "title": "__Ice Asylum__ <:iceasylum:553050196817215491>",
-    "description": "⬥ Cooldown: 500t (300s)\n⬥ Duration: 34t (22.2s)\n⬥ Heals players nearby for 1 - 7% of their max HP (based on proximity) every 6t (3.6s)\n⬥ Healing capacity of 300% of your max HP\n⬥ Shares cooldown with <:excal:641337999170207763>",
+    "title": "__Ice Asylum__ <:iceasylum:1582674337163378688>",
+    "description": "⬥ Cooldown: 500t (300s)\n⬥ Duration: 34t (22.2s)\n⬥ Heals players nearby for 1 - 7% of their max HP (based on proximity) every 6t (3.6s)\n⬥ Healing capacity of 300% of your max HP\n⬥ Shares cooldown with <:excal:1582681258146660462>",
     "color": 12190465
   }
 }
@@ -196,7 +196,7 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 .
 {
   "embed": {
-    "title": "__Onslaught__ <:onsl:513190159085207555>",
+    "title": "__Onslaught__ <:onsl:1582674353512906772>",
     "description": "⬥ Cooldown: 200t (120s)\n⬥ Channeled ability\n⬥ Up to 26 hits\n\u00a0\u00a0\u00a0\u00a0• Drain adrenaline 25 at per hit to 0\n\u00a0\u00a0\u00a0\u00a0• Subsequent hits damage you for 25% of the outgoing hit",
     "color": 12190465
   }
@@ -218,7 +218,7 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 .
 {
   "embed": {
-    "title": "<:constitution:689509250887712902> __Constitution Ability Index__ <:constitution:689509250887712902>",
+    "title": "<:constitution:1582679419976159282> __Constitution Ability Index__ <:constitution:1582679419976159282>",
     "description": "⬥ Click the links to quickly navigate to that ability's information.\n⬥ General notes can be found in the introduction [here]($linkmsg_intro$).",
     "color": 12190465,
     "fields": [
@@ -255,7 +255,7 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
     "color": 39423,
     "fields": [
       {
-      	"name": "__Constitution Abilities__ <:constitution:689509250887712902>",
+      	"name": "__Constitution Abilities__ <:constitution:1582679419976159282>",
         "value": "⬥ [Auto Attacks]($linkmsg_constitutionAutos$)\n⬥ [Basics]($linkmsg_constitutionBasics$)\n⬥ [Thresholds]($linkmsg_constitutionThresholds$)\n⬥ [Thresholds]($linkmsg_constitutionSpecs$)\n⬥ [Ultimates]($linkmsg_constitutionUltimates$)",
         "inline": true
       }

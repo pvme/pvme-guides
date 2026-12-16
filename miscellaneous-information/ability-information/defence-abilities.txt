@@ -6,7 +6,7 @@ Some general notes:
 ⬥ The game runs on an internal tick system: **1t (tick) = 0.6s (seconds)**.
 ⬥ The minimum time between abilities is called the global cooldown: **1 gcd = 3t = 1.8s**.
 ⬥ Auto attacks will only give adrenaline if they hit (splash = no adrenaline gain).
-    • Debuff spells like Vuln <:Vuln:537349530551582720> or Enfeeble <:Enfeeble:567727986409734145> or Smoke Cloud <:smokecloud:856635090641879050> do not give adrenaline.
+    • Debuff spells like Vuln <:Vuln:1582678294996717649> or Enfeeble <:enfeeble:1582674416746102975> or Smoke Cloud <:smokecloud:1582674557481783328> do not give adrenaline.
 ⬥ Some useful sheets and resources are given below.
 
 .
@@ -33,7 +33,7 @@ Some general notes:
 *Note: If you have any difficulties in using the tools or understanding what the information means, you can always ask in <#656898197561802760>*.
 
 .
-## __Defence <:defence:689509250979987525>__
+## __Defence <:defence:1582683800532553858>__
 This section covers auto attacks, basics, thresholds, ultimate abilities and special attacks for Defence.
 
 .
@@ -41,7 +41,7 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 .tag:defenceAutos
 {
   "embed": {
-    "title": "__Default Defence Auto__ <:defence:689509250979987525>",
+    "title": "__Default Defence Auto__ <:defence:1582683800532553858>",
     "description": "⬥ Cooldown: Based on Weapon Speed\n\u00a0\u00a0\u00a0\u00a0• Fastest: 4t (2.4s)\n\u00a0\u00a0\u00a0\u00a0• Fast: 5t (3.0s)\n\u00a0\u00a0\u00a0\u00a0• Average: 6t (3.6s)\n⬥ Takes on style of main hand weapon",
     "color": 7961980
   }
@@ -79,7 +79,7 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 .
 {
   "embed": {
-    "title": "__Cease__ <:cease:864235458464186418>",
+    "title": "__Cease__ <:cease:1582674307685814284>",
     "description": "⬥ Cooldown: 0t (0s)\n⬥ Stops the following:\n\u00a0\u00a0\u00a0\u00a0• Channelled abilities\n\u00a0\u00a0\u00a0\u00a0• Familiar attacks for 10t (6s)\n\u00a0\u00a0\u00a0\u00a0• Auto-retaliate for 10t (6s)\n\u00a0\u00a0\u00a0\u00a0• Queued abilities\n⬥ Cancelled by attacking target\n⬥ Generates no adrenaline",
     "color": 7961980
   }
@@ -90,7 +90,7 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 .
 {
   "embed": {
-    "title": "__Divert__ <:divert:787904334377648130>",
+    "title": "__Divert__ <:divert:1582674319702630562>",
     "description": "⬥ Cooldown: 34t (20.4s)\n⬥ Duration: 10t (6s)\n⬥ Shares cooldown with <:res:535541258844635148>\n⬥ Generates 0.8 to 50 adrenaline (1.6 to 100 under the effects of <:nat:535541258131865633>)\n\u00a0\u00a0\u00a0\u00a0• [Divert calculator](https://runescape.wiki/w/Calculator:Combat/Divert)",
         "footer": {
       "text": "This ability requires a shield or defender - the effects will be lost if removed."
@@ -116,7 +116,7 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 {
   "embed": {
     "title": "__Preparation__ <:prep:535541258546970624>",
-    "description": "⬥ Cooldown: 34t (20.4s)\n⬥ Duration: 16t (9.6s)\n⬥ Reduces any remaining cooldown of <:res:535541258844635148> / <:divert:787904334377648130> by 5t (3s) per attack received",
+    "description": "⬥ Cooldown: 34t (20.4s)\n⬥ Duration: 16t (9.6s)\n⬥ Reduces any remaining cooldown of <:res:535541258844635148> / <:divert:1582674319702630562> by 5t (3s) per attack received",
         "footer": {
       "text": "This ability requires a shield or defender - the effects will be lost if removed."
     },
@@ -141,7 +141,7 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 {
   "embed": {
     "title": "__Resonance__ <:res:535541258844635148>",
-    "description": "⬥ Cooldown: 25t (15s)\n⬥ Duration: 10t (6s)\n⬥ Shares cooldown with <:divert:787904334377648130>\n⬥ Heal for (50 + 0.5 x shield tier)% of incoming hit",
+    "description": "⬥ Cooldown: 25t (15s)\n⬥ Duration: 10t (6s)\n⬥ Shares cooldown with <:divert:1582674319702630562>\n⬥ Heal for (50 + 0.5 x shield tier)% of incoming hit",
         "footer": {
       "text": "This ability requires a shield or defender - the effects will be lost if removed."
     },
@@ -167,7 +167,7 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 .
 {
   "embed": {
-    "title": "__Devotion__ <:devo:513190158728953857>",
+    "title": "__Devotion__ <:devo:1582674315990667385>",
     "description": "⬥ Cooldown: 100t (60s)\n⬥ Duration: 15t (9.6s) to 30t (19.2s)\n\u00a0\u00a0\u00a0\u00a0• Killing an enemy adds 8t (4.8s) to base duration\n⬥ While active protection prayers are 100% effective",
     "color": 7961980
   }
@@ -209,7 +209,7 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 {
   "embed": {
     "title": "__Barricade__ <:cade:535541306353778689>",
-    "description": "⬥ Cooldown: 100t (60s) to 140t (84s)\n\u00a0\u00a0\u00a0\u00a0• Effected by turtling perk\n⬥ Duration: 8t (4.8s) to 29t (17.4s)\n\u00a0\u00a0\u00a0\u00a0• Effected by shield tier, <:malletops:690136117374484508>, and turtling perk\n⬥ Full table of duration and cooldowns can be found [here](https://runescape.wiki/w/Calculator:Combat/Barricade)\n⬥ Blocks all incoming damage *except* hard typeless",
+    "description": "⬥ Cooldown: 100t (60s) to 140t (84s)\n\u00a0\u00a0\u00a0\u00a0• Effected by turtling perk\n⬥ Duration: 8t (4.8s) to 29t (17.4s)\n\u00a0\u00a0\u00a0\u00a0• Effected by shield tier, <:malletops:1582683734941896826>, and turtling perk\n⬥ Full table of duration and cooldowns can be found [here](https://runescape.wiki/w/Calculator:Combat/Barricade)\n⬥ Blocks all incoming damage *except* hard typeless",
         "footer": {
       "text": "This ability requires a shield or defender - the effects will be lost if removed."
     },
@@ -248,7 +248,7 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 {
   "embed": {
     "title": "__Rejuvenate__ <:rejuvenate:535541258873995284>",
-    "description": "⬥ Cooldown: 500t (300s)\n⬥ Duration: 16t (9.6s)\n⬥ Gain 2.5% of hp per tick while active (40% total)\n⬥ Shares cooldown with <:excal:641337999170207763>",
+    "description": "⬥ Cooldown: 500t (300s)\n⬥ Duration: 16t (9.6s)\n⬥ Gain 2.5% of hp per tick while active (40% total)\n⬥ Shares cooldown with <:excal:1582681258146660462>",
         "footer": {
       "text": "This ability requires a shield or defender - the effects will be lost if removed."
     },
@@ -261,7 +261,7 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
 .
 {
   "embed": {
-    "title": "<:defence:689509250979987525> __Defence Ability Index__ <:defence:689509250979987525>",
+    "title": "<:defence:1582683800532553858> __Defence Ability Index__ <:defence:1582683800532553858>",
     "description": "⬥ Click the links to quickly navigate to that ability's information.\n⬥ General notes can be found in the introduction [here]($linkmsg_intro$).",
     "color": 7961980,
     "fields": [
@@ -298,7 +298,7 @@ This section covers auto attacks, basics, thresholds, ultimate abilities and spe
     "color": 39423,
     "fields": [
       {
-      	"name": "__Defence Abilities__ <:defence:689509250979987525>",
+      	"name": "__Defence Abilities__ <:defence:1582683800532553858>",
         "value": "⬥ [Auto Attacks]($linkmsg_defenceAutos$)\n⬥ [Basics]($linkmsg_defenceBasics$)\n⬥ [Thresholds]($linkmsg_defenceThresholds$)\n⬥ [Ultimates]($linkmsg_defenceUltimates$)",
         "inline": true
       }
